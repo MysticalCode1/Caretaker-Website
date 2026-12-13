@@ -1,0 +1,45 @@
+[
+  {
+    "id": "user-family-01",
+    "name": "Rahul Sharma",
+    "email": "sharma.family@example.com",
+    "phone": "+91 98765 43210",
+    "location": "Bellandur, Bengaluru",
+    "careNeeds": "Elderly mobility and companionship care",
+    "password": "password123",
+    "saved": [
+      "priya-sharma",
+      "arjun-mehta"
+    ]
+  },
+  {
+    "id": "e461cd9d-7481-408a-bda4-75e25d637f6b",
+    "name": "Tanishq",
+    "phone": "9876543210",
+    "location": "delhi",
+    "careNeeds": "",
+    "email": "tanishq.384m@gmail.com",
+    "password": "12345678",
+    "saved": []
+  },
+  {
+    "id": "6f8c463d-5f3d-4a76-9c4a-8eac3d24a2ff",
+    "name": "Arman",
+    "phone": "1236547890",
+    "location": "Bengaluru",
+    "careNeeds": "Elderly / Patient Care",
+    "email": "hardik12@gmail.com",
+    "password": "H12345AR",
+    "saved": []
+  },
+  {
+    "id": "1c94c19a-8c40-4877-9cfb-8abbfc666920",
+    "name": "Vikram Malhotra",
+    "phone": "9876501234",
+    "location": "Indiranagar, Bengaluru",
+    "careNeeds": "Senior Companionship",
+    "email": "vikram.care@example.com",
+    "password": "password123",
+    "saved": []
+  }
+]
